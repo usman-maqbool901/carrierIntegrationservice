@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "InvalidRequest",
+        "message": "Invalid shipment request"
+      }
+    ]
+  }
+}

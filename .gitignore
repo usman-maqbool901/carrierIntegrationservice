@@ -1,0 +1,16 @@
+/node_modules
+/dist
+/build
+/coverage
+/logs
+/temp
+/backup
+/archive
+/cache
+/docs
+/examples
+/tests
+/tools
+/utils
+/requirement
+.DS_Store
